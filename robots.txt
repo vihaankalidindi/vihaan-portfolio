@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vihaankalidindi.github.io/vihaan-portfolio/sitemap.xml
