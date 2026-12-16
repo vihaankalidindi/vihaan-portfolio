@@ -1,7 +1,7 @@
 const header = document.querySelector(".site-header");
 const menu = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#site-nav");
-const compactHeader = window.matchMedia("(max-width: 47rem)");
+const compactHeader = window.matchMedia("(max-width: 52rem)");
 
 function setMenu(expanded) {
   menu.setAttribute("aria-expanded", String(expanded));
@@ -38,6 +38,18 @@ header.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
     setMenu(false);
     menu.focus();
+  }
+});
+
+header.addEventListener("focusout", (event) => {
+  if (event.relatedTarget && !header.contains(event.relatedTarget)) {
+    setMenu(false);
+  }
+});
+
+document.addEventListener("click", (event) => {
+  if (compactHeader.matches && !header.contains(event.target)) {
+    setMenu(false);
   }
 });
 

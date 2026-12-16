@@ -2,14 +2,49 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Vihaan Kalidindi is a Cybersecurity and Risk Management undergraduate at UT Dallas. Explore his security labs, experience, and certifications.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Vihaan Kalidindi is a first-year Cybersecurity and Risk Management student at UT Dallas seeking Summer 2027 cybersecurity and IT audit internships.">
   <meta name="theme-color" content="#0a1019">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vihaan Kalidindi | Cybersecurity &amp; Risk Management">
+  <meta property="og:description" content="First-year UT Dallas student seeking Summer 2027 cybersecurity and IT audit internships.">
+  <meta property="og:url" content="https://vihaankalidindi.github.io/vihaan-portfolio/">
+  <meta property="og:image" content="https://vihaankalidindi.github.io/vihaan-portfolio/assets/network-sculpture.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="810">
+  <meta property="og:image:alt" content="Abstract blue network sculpture with illuminated connections">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vihaan Kalidindi | Cybersecurity &amp; Risk Management">
+  <meta name="twitter:description" content="First-year UT Dallas student seeking Summer 2027 cybersecurity and IT audit internships.">
+  <meta name="twitter:image" content="https://vihaankalidindi.github.io/vihaan-portfolio/assets/network-sculpture.webp">
+  <meta name="twitter:image:alt" content="Abstract blue network sculpture with illuminated connections">
   <title>Vihaan Kalidindi | Cybersecurity &amp; Risk Management</title>
+  <link rel="canonical" href="https://vihaankalidindi.github.io/vihaan-portfolio/">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <link rel="preload" href="./assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css">
   <script src="./site.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Vihaan Kalidindi",
+      "url": "https://vihaankalidindi.github.io/vihaan-portfolio/",
+      "description": "First-year BS Cybersecurity and Risk Management student at UT Dallas.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "The University of Texas at Dallas",
+        "department": {
+          "@type": "Organization",
+          "name": "Naveen Jindal School of Management"
+        }
+      },
+      "sameAs": ["https://github.com/vihaankalidindi"]
+    }
+  </script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -17,7 +52,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Vihaan Kalidindi, home">
-        <span class="brand-mark" aria-hidden="true">VK</span>
+        <img class="brand-mark" src="./assets/favicon.png" alt="" width="64" height="64">
         <span>Vihaan Kalidindi</span>
       </a>
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
@@ -26,6 +61,7 @@
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a class="nav-contact" href="#contact">Contact</a>
@@ -38,18 +74,13 @@
       <div class="hero-copy">
         <p class="eyebrow hero-field">Cybersecurity &amp; Risk Management</p>
         <h1 id="name">Vihaan <span>Kalidindi</span></h1>
-        <p class="goal">My goal is to become a CISO at a Fortune 500 company.</p>
+        <p class="positioning">I translate security findings into business terms.</p>
+        <p class="availability">Seeking <strong>Summer 2027</strong> cybersecurity and IT audit internships.</p>
         <div class="actions">
-          <a class="button button-primary" href="#projects">View projects</a>
-          <a class="button button-outline" href="./resume.pdf" aria-describedby="resume-note">
-            Resume <span class="file-type" aria-hidden="true">PDF</span>
-          </a>
-          <span class="visually-hidden" id="resume-note">Placeholder PDF</span>
+          <a class="button button-primary" href="#projects">Projects <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="https://github.com/vihaankalidindi" rel="noopener">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+          <a class="button button-plain" href="#contact">Contact</a>
         </div>
-        <ul class="hero-contact" role="list">
-          <li><a href="mailto:vihaan.kalidindi@gmail.com">vihaan.kalidindi@gmail.com</a></li>
-          <li><a href="tel:+14695454381">(469) 545-4381</a></li>
-        </ul>
       </div>
 
       <div class="hero-art" aria-hidden="true">
@@ -57,82 +88,145 @@
       </div>
     </section>
 
-    <section id="about" class="section about wrap" aria-labelledby="about-heading" tabindex="-1">
-      <div class="about-copy">
-        <p class="eyebrow">About</p>
-        <h2 id="about-heading">Security meets<br class="wide-break"> business strategy.</h2>
-        <p>I see my role as a “translator” between technical security expertise and business strategy. I want to help leaders understand what security findings mean for the business and decide which risks to address first.</p>
-      </div>
-      <div class="education">
-        <p class="eyebrow">Education</p>
-        <h3>The University of Texas at Dallas</h3>
-        <p>Naveen Jindal School of Management</p>
-        <div class="education-details">
-          <p>Cybersecurity and Risk Management</p>
-          <p>First-year undergraduate <span aria-hidden="true">·</span> Class of 2030</p>
+    <div class="section profile wrap">
+      <section id="about" aria-labelledby="about-heading" tabindex="-1">
+        <h2 id="about-heading">About</h2>
+        <p class="goal">My goal is to become a CISO at a Fortune 500 company.</p>
+        <div class="education">
+          <h3>The University of Texas at Dallas</h3>
+          <p>Naveen Jindal School of Management</p>
+          <div class="education-details">
+            <p>BS in Cybersecurity and Risk Management</p>
+            <p>First-year student <span aria-hidden="true">·</span> Class of 2030</p>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+      <section id="how-i-work" aria-labelledby="approach-heading">
+        <h2 id="approach-heading">How I work</h2>
+        <ol class="approach-list">
+          <li>
+            <h3>Understand the technical finding</h3>
+            <p>I check what happened, what was affected, and what the evidence shows.</p>
+          </li>
+          <li>
+            <h3>Translate the business impact</h3>
+            <p>I explain what the finding could mean for the people and work that depend on the system.</p>
+          </li>
+          <li>
+            <h3>Prioritize the risk</h3>
+            <p>I weigh how likely the risk is and how serious it could be to decide what needs attention first.</p>
+          </li>
+        </ol>
+      </section>
+    </div>
 
     <section id="projects" class="section projects wrap" aria-labelledby="projects-heading" tabindex="-1">
       <h2 id="projects-heading">Projects</h2>
       <div class="project-grid">
         <article class="project-card project-featured">
-          <p class="eyebrow">Security monitoring</p>
-          <h3>Home SOC detection lab</h3>
-          <p class="project-description">Elastic SIEM (Elasticsearch and Kibana) runs in Docker on a MacBook Pro. A Windows 11 ARM VM runs in UTM, with Elastic Agent managed through Fleet.</p>
-          <p class="project-status">MITRE-mapped detection rules in progress</p>
+          <div>
+            <p class="project-status status-active">In progress</p>
+            <h3>Home SOC detection lab</h3>
+            <ul class="tags" aria-label="Home SOC lab technologies" role="list">
+              <li>Docker</li>
+              <li>Elasticsearch</li>
+              <li>Kibana</li>
+              <li>UTM</li>
+              <li>Windows 11 ARM</li>
+            </ul>
+          </div>
+          <div class="project-details">
+            <p>Elasticsearch and Kibana 9.6.0 ARM64 running in Docker on a MacBook Pro M4 Pro, verified healthy and localhost-only.</p>
+            <p>A Windows 11 ARM VM is installed in UTM and being prepared as the monitored endpoint.</p>
+            <p class="project-next">Elastic Agent onboarding and MITRE-mapped detection rules are the next phase, not completed work.</p>
+          </div>
         </article>
         <article class="project-card">
-          <p class="eyebrow">Security monitoring</p>
+          <p class="project-status">Configured</p>
           <h3>Wazuh home lab</h3>
           <p class="project-description">An all-in-one Wazuh VM in VirtualBox, with an agent and a custom brute-force detection rule.</p>
+          <ul class="tags" aria-label="Wazuh lab technologies" role="list">
+            <li>Wazuh</li>
+            <li>VirtualBox</li>
+          </ul>
         </article>
         <article class="project-card">
-          <p class="eyebrow">Entrepreneurship</p>
+          <p class="project-status">Past work</p>
           <h3>SlatePath</h3>
           <p class="project-description">An AI academic and career planning startup I co-founded.</p>
+          <ul class="tags" aria-label="SlatePath technologies" role="list">
+            <li>AI models</li>
+          </ul>
         </article>
       </div>
+    </section>
+
+    <section id="writing" class="section writing wrap" aria-labelledby="writing-heading" tabindex="-1">
+      <h2 id="writing-heading">Risk briefs</h2>
+      <article class="writing-card">
+        <div class="writing-meta">
+          <p>Business risk memo, one page</p>
+          <p><time datetime="2026-12-16">December 16, 2026</time></p>
+        </div>
+        <h3>NemesIIS: patching is no longer the whole job</h3>
+        <p>Attackers used NemesIIS to break into internet-facing IIS servers running classic ASP.NET. Patching closes the flaw, and teams still need to check for earlier break-ins. The memo covers what leaders should ask about first, including isolating servers that have no fix, checking logs, and replacing exposed credentials.</p>
+        <p>The memo draws on public reporting from CISA, Huntress, Unit 42, and Sophos.</p>
+        <a class="button button-outline writing-link" href="./writing/nemesiis-business-risk-memo.pdf" target="_blank" rel="noopener" aria-label="Read the memo (PDF), opens in a new tab">Read the memo (PDF) <span class="external-arrow" aria-hidden="true"></span></a>
+      </article>
     </section>
 
     <section id="experience" class="section experience wrap" aria-labelledby="experience-heading" tabindex="-1">
       <h2 id="experience-heading">Experience</h2>
       <ul class="experience-list" role="list">
         <li>
-          <div>
-            <h3>SlatePath</h3>
-            <p>Co-Founder and COO</p>
+          <div class="role-header">
+            <div>
+              <h3>SlatePath</h3>
+              <p>Co-founder and COO</p>
+            </div>
+            <div class="experience-meta">
+              <p><time datetime="2025-06">Jun 2025</time> – <time datetime="2026-06">Jun 2026</time></p>
+              <p>Frisco, TX</p>
+            </div>
           </div>
-          <div class="experience-meta">
-            <p><time datetime="2025-06">Jun 2025</time> – <time datetime="2026-06">Jun 2026</time></p>
-            <p>Frisco, TX</p>
-          </div>
+          <ul class="role-details">
+            <li>Coordinated operational projects, employee relations, and communications with external partners.</li>
+            <li>Worked with AI models and developers.</li>
+          </ul>
         </li>
         <li>
-          <div>
-            <h3>Best Buy</h3>
-            <p>Retail Sales Associate</p>
+          <div class="role-header">
+            <div>
+              <h3>Best Buy</h3>
+              <p>Retail Sales Associate</p>
+            </div>
+            <div class="experience-meta">
+              <p><time datetime="2024-08">Aug 2024</time> – <time datetime="2025-11">Nov 2025</time></p>
+              <p>Frisco, TX</p>
+            </div>
           </div>
-          <div class="experience-meta">
-            <p><time datetime="2024-08">Aug 2024</time> – <time datetime="2025-11">Nov 2025</time></p>
-            <p>Frisco, TX</p>
-          </div>
+          <ul class="role-details">
+            <li>Helped customers choose products by turning complex product information into clear recommendations.</li>
+            <li>Provided technical troubleshooting.</li>
+          </ul>
         </li>
         <li>
-          <div>
-            <h3>SmartSteps</h3>
-            <p>Volunteer IT</p>
-          </div>
+          <h3>SmartSteps</h3>
+          <ul class="role-details">
+            <li>Volunteered in IT.</li>
+          </ul>
         </li>
         <li>
-          <div>
+          <div class="role-header">
             <h3>Eagle Scout, Troop 77</h3>
-            <p>Senior Patrol Leader <span aria-hidden="true">·</span> Led 70+ Scouts</p>
+            <div class="experience-meta">
+              <p><time datetime="2019-02">Feb 2019</time> – <time datetime="2026-06">Jun 2026</time></p>
+            </div>
           </div>
-          <div class="experience-meta">
-            <p><time datetime="2019-02">Feb 2019</time> – <time datetime="2026-06">Jun 2026</time></p>
-          </div>
+          <ul class="role-details">
+            <li>Served as Senior Patrol Leader, Assistant Senior Patrol Leader, and Quartermaster.</li>
+            <li>Led 70+ Scouts.</li>
+          </ul>
         </li>
       </ul>
     </section>
@@ -140,31 +234,49 @@
     <section id="skills" class="section skills wrap" aria-labelledby="skills-heading" tabindex="-1">
       <h2 id="skills-heading">Skills</h2>
       <div class="skills-layout">
-        <dl class="skills-list">
-          <div>
-            <dt>Networking</dt>
-            <dd>TCP/IP, subnetting, DNS, DHCP, VLANs, routing and switching</dd>
+        <div>
+          <h3>Core skills</h3>
+          <dl class="skills-list">
+            <div>
+              <dt>Networking</dt>
+              <dd>TCP/IP, subnetting, DNS, DHCP, VLANs, routing and switching</dd>
+            </div>
+            <div>
+              <dt>Systems</dt>
+              <dd>Windows, macOS</dd>
+            </div>
+            <div>
+              <dt>Productivity</dt>
+              <dd>Microsoft Excel (Pivot Tables and data analysis)</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>English (native), Spanish (limited working proficiency)</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="skills-sidebar">
+          <div class="tools">
+            <h3>Tools I am building with</h3>
+            <ul class="tags" role="list">
+              <li>Docker</li>
+              <li>Elasticsearch</li>
+              <li>Kibana</li>
+              <li>UTM</li>
+              <li>VirtualBox</li>
+              <li>Wireshark</li>
+              <li>Git and GitHub</li>
+              <li>Ubuntu Linux</li>
+            </ul>
           </div>
-          <div>
-            <dt>Systems</dt>
-            <dd>Windows, macOS</dd>
+          <div class="certifications">
+            <h3>Certifications</h3>
+            <ul>
+              <li>CompTIA Network+</li>
+              <li>Cisco CCNAv7: Introduction to Networks</li>
+              <li>Cisco Content Networking Specialist</li>
+            </ul>
           </div>
-          <div>
-            <dt>Productivity</dt>
-            <dd>Microsoft Excel (Pivot Tables, data analysis)</dd>
-          </div>
-          <div>
-            <dt>Languages</dt>
-            <dd>English (native), Spanish (limited working proficiency)</dd>
-          </div>
-        </dl>
-        <div class="certifications">
-          <h3>Certifications</h3>
-          <ul>
-            <li>CompTIA Network+</li>
-            <li>Cisco CCNAv7: Introduction to Networks</li>
-            <li>Cisco Content Networking Specialist</li>
-          </ul>
         </div>
       </div>
     </section>
@@ -182,12 +294,12 @@
             <dd><a href="tel:+14695454381">(469) 545-4381</a></dd>
           </div>
           <div>
-            <dt>LinkedIn</dt>
-            <dd>Link to be added</dd>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/vihaankalidindi" rel="noopener">vihaankalidindi</a></dd>
           </div>
           <div>
-            <dt>GitHub</dt>
-            <dd>Link to be added</dd>
+            <dt>Location</dt>
+            <dd>Frisco / Richardson, TX</dd>
           </div>
         </dl>
       </div>
@@ -195,8 +307,11 @@
   </main>
 
   <footer class="wrap footer">
-    <span>Vihaan Kalidindi</span>
-    <a href="#top">Back to top</a>
+    <div class="footer-identity">
+      <span>Vihaan Kalidindi</span>
+      <a href="https://github.com/vihaankalidindi" rel="noopener">GitHub</a>
+    </div>
+    <p>Updated <time datetime="2026-12">December 2026</time></p>
   </footer>
 </body>
 </html>
